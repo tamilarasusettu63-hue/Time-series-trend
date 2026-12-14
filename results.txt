@@ -1,0 +1,29 @@
+MONTHLY SALES AND MONTH-OVER-MONTH CHANGE
+          sales  previous_month  mom_change_pct
+date                                           
+2025-07  644277             NaN             NaN
+2025-08  696702        644277.0             8.1
+2025-09  671181        696702.0            -3.7
+2025-10  923375        671181.0            37.6
+2025-11  947002        923375.0             2.6
+2025-12  776544        947002.0           -18.0
+2026-01  808213        776544.0             4.1
+2026-02  763287        808213.0            -5.6
+2026-03  867126        763287.0            13.6
+2026-04  856697        867126.0            -1.2
+2026-05  914045        856697.0             6.7
+2026-06  897319        914045.0            -1.8
+
+AVERAGE DAILY SALES BY WEEKDAY
+weekday
+Monday       23121.0
+Tuesday      21565.0
+Wednesday    23105.0
+Thursday     24297.0
+Friday       28296.0
+Saturday     34541.0
+Sunday       32465.0
+
+Average monthly sales, first 3 months: Rs 670,720
+Average monthly sales, last 3 months:  Rs 889,354
+Growth: 32.6%
